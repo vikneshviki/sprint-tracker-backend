@@ -1,0 +1,4 @@
+com\sprinttracker\service\StoryService.class
+com\sprinttracker\controller\StoryController.class
+com\sprinttracker\SprintTrackerApplication.class
+com\sprinttracker\model\Story.class
